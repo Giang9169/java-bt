@@ -1,0 +1,24 @@
+1
+A01
+Lê Nam
+Hà Nội
+KV3
+A
+1
+B02
+Đặng Mai
+Cao Bằng
+KV1
+B
+1
+C03
+Đỗ Lan
+Hải Phòng
+KV2
+C
+3
+2
+b02
+2
+X00
+0
